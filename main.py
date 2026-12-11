@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Write a one-line dog's Yelp review to /output/entry.txt."""
+"""Write a one-line dog's Yelp review to /output/entry.txt.
+
+The review is built like a real diner's: the three-star rating lands
+first, the complaint is one exact household detail (fish microwaved at
+midnight, the smell blamed on the dog), and the apology — crispy fish
+skin — is the reason this reviewer keeps coming back.
+"""
 
 import os
 
